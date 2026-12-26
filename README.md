@@ -87,6 +87,75 @@ Through this task, I improved my understanding of Java File Handling, Exception 
 - Generate report cards in PDF format.
 - Improve handling of invalid user input.
 
+## How to Run
+
+1. Install Java JDK on your system.
+2. Open the project folder in Visual Studio Code.
+3. Open ReportCardGenerator.java.
+4. Click the Run button.
+5. Select Option 1 to enter student names and marks.
+6. View the generated report cards in the terminal.
+7. The program automatically generates marks.txt
+   and report.txt.
+8. Select Option 2 to generate reports from the
+   existing marks file.
+
+## Sample Run
+
+```text
+===== REPORT CARD GENERATOR =====
+1. Enter student details
+2. Generate report from existing file
+Enter choice: 1
+Enter number of students: 2
+
+Student 1
+Enter name: SANJU
+Enter subject 1 marks: 95
+Enter subject 2 marks: 98
+Enter subject 3 marks: 99
+
+Student 2
+Enter name: RONIT
+Enter subject 1 marks: 89
+Enter subject 2 marks: 45
+Enter subject 3 marks: 67
+
+===== STUDENT REPORT =====
+Student: SANJU
+Total Marks: 292/300
+Percentage: 97.33%
+Grade: A+
+
+Student: RONIT
+Total Marks: 201/300
+Percentage: 67.00%
+Grade: C
+
+Report saved successfully!
+```
+
+## Reflection
+
+I developed a Report Card Generator using Java
+File Handling and Exception Handling.
+
+This task helped me understand Scanner, FileReader,
+FileWriter, BufferedReader, try-catch blocks
+and data processing.
+
+Initially, I encountered a file-not-found error
+because marks.txt did not exist. I resolved this
+by using Option 1 to generate the input file before
+selecting Option 2.
+
+I also implemented automatic file generation,
+menu-based execution and marks validation.
+
+In the future, I would like to support a variable
+number of subjects, improve input validation and
+generate report cards in PDF format.
+
 ## Developed By
 
 Sanju Chauhan
