@@ -1,0 +1,12 @@
+===== STUDENT REPORT =====
+
+Student: sanju
+Total Marks: 142/300
+Percentage: 47.33%
+Grade: D
+
+Student: ronit
+Total Marks: 124/300
+Percentage: 41.33%
+Grade: D
+
